@@ -4,20 +4,20 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="380">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=B83280&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science;Computer+Vision+%7C+ML+%7C+Generative+AI;BBuilding+real+pipelines%2C+not+just+notebooks" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=B83280&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Machine+Learning+%7C+Computer+Vision;Exploring+Generative+AI" alt="Typing SVG" />
 
-# 👋🏼HI, I'm Swetha!
-### Learning how Machines learn
+# 👋🏼 Hi, I'm Swetha!
+### Learning how machines learn
 
 </div>
 
 <br>
 
-AI & Data Science undergrad building end-to-end ML systems - from real-time object detection pipelines to LLM-powered tools. I care about whether something actually runs in production, not whether it works once in a notebook.
+I'm a B.Tech student in Artificial Intelligence & Data Science at SNS College of Engineering, Coimbatore, graduating in 2027. I'm mainly interested in machine learning and computer vision, and I'm exploring generative AI, especially fine-tuning LLMs efficiently.
 
-- 🔬 Currently building **DataForge** - an ML dataset cleaning & preprocessing tool
-- 🛰️ Shipped real-time CV pipelines (YOLOv8 + TensorFlow) 
-- 🧠 Comfortable across the stack: dataset curation → model training → deployment-ready inference
+- 🔬 Currently working on **DataForge**, a dataset preparation tool for ML
+- 🛰️ Interned on real-time object detection with YOLOv8 and TensorFlow
+- 🧠 Interested in computer vision, model training, and LLM fine-tuning
 - 📫 Reach me: [LinkedIn](https://linkedin.com/in/swethasenthilkumar29) · swethas29sw@gmail.com
 
 <br>
@@ -34,8 +34,8 @@ AI & Data Science undergrad building end-to-end ML systems - from real-time obje
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Generative AI:** Gemini API · Prompt Engineering · LLM Integration
-**CV tooling:** YOLOv8 · Roboflow · Pillow · imagehash
+**Generative AI:** Prompt Engineering · LLM Fine-Tuning (LoRA/PEFT) · Gemini API
+**CV tooling:** YOLOv8 · OpenCV · Roboflow
 
 <br>
 
@@ -46,14 +46,14 @@ AI & Data Science undergrad building end-to-end ML systems - from real-time obje
 <td width="50%" valign="top">
 
 **🗑️ [SenseSort](https://github.com/swetha-s29/sensesort)**
-AI-based smart waste segregation & civic reporting system. YOLOv8 classification with confidence-threshold-aware decision logic for deployment-ready performance.
+Waste segregation and civic reporting app using YOLOv8 classification.
 `Python` `YOLOv8` `Flask` `React.js` `OpenCV`
 
 </td>
 <td width="50%" valign="top">
 
 **🧹 [DataForge](https://github.com/swetha-s29/dataforge)** — *in progress*
-Automated ML dataset preparation tool: duplicate detection, folder-structure validation, class-imbalance analysis, and clean train/val/test split generation with audit reports.
+Dataset preparation tool for duplicate detection, class-imbalance analysis, and train/val/test splits.
 `Python` `Streamlit` `Pandas` `OpenCV` `imagehash`
 
 </td>
@@ -62,15 +62,15 @@ Automated ML dataset preparation tool: duplicate detection, folder-structure val
 <td width="50%" valign="top">
 
 **⏳ [TimeLoom](https://github.com/swetha-s29/timeloom)**
-AI-powered productivity & planning platform. Custom prompt engineering on the Gemini API for context-aware task management and recommendations.
+Task planning app built on the Gemini API.
 `Python` `Gemini API` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
 **🏆 Achievements**
-Runner-up, Ideathon @ NIT Trichy · Solo organizer, Inter-College Ideathon (90 participants, 20 institutions)
-`Databricks GenAI` `Azure AZ-900` `IBM ML w/ Python`
+Runner-up, Ideathon @ NIT Trichy · Organizer, Inter-College Ideathon (90 participants, 20 institutions)
+`Azure AI-900` `IBM ML w/ Python`
 
 </td>
 </tr>
