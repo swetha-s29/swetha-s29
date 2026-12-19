@@ -13,65 +13,68 @@
 
 <br>
 
-```python
-swetha = {
-    "studying":   "AI & Data Science, final year @ SNS College of Engineering",
-    "focus":      ["Computer Vision", "Machine Learning", "Generative AI"],
-    "work_so_far": "annotating, cleaning and validating datasets for CV models",
-    "building":   "DataForge, a dataset preparation tool for ML",
-    "learning":   "fine-tuning LLMs with LoRA adapters",
-    "recognition": "Runner-up, Ideathon @ NIT Trichy",
-}
+```yaml
+model_card:
+  name: Swetha Senthilkumar
+  base_model: B.Tech, AI & Data Science (SNS College of Engineering, 2027)
+  specialization: [Computer Vision, Machine Learning, Generative AI]
+  training_data: annotating, cleaning and validating image datasets
+  now_training: LoRA fine-tuning of LLMs
+  in_development: DataForge
+  recognition: Runner-up, Ideathon @ NIT Trichy
+  availability: open to internships and entry-level roles
 ```
 
 <br>
 
 <div align="center">
 
-### 🛠️ Tech Stack
+### ⚙️ How I Work: Data → Model → Demo
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="22%">
 
-**🧮 ML & Data**
+**01 · Data**<br><sub>collect · clean · validate</sub>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-</td>
-<td align="center" valign="top" width="50%">
-
-**👁️ Computer Vision**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge)
-![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white)
+![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logo=roboflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![imagehash](https://img.shields.io/badge/imagehash-444444?style=flat-square)
 
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
+<td align="center" width="3%">➜</td>
+<td align="center" valign="top" width="22%">
 
-**🧠 Generative AI**
+**02 · Train**<br><sub>build · evaluate</sub>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LoRA / PEFT](https://img.shields.io/badge/LoRA_%2F_PEFT-8B2252?style=for-the-badge)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A0DAD?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
 
 </td>
-<td align="center" valign="top" width="50%">
+<td align="center" width="3%">➜</td>
+<td align="center" valign="top" width="22%">
 
-**🌐 Apps & Web**
+**03 · Adapt**<br><sub>fine-tune · prompt</sub>
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LoRA / PEFT](https://img.shields.io/badge/LoRA_%2F_PEFT-8B2252?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A0DAD?style=flat-square)
+
+</td>
+<td align="center" width="3%">➜</td>
+<td align="center" valign="top" width="22%">
+
+**04 · Demo**<br><sub>show it working</sub>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 </td>
 </tr>
@@ -79,9 +82,16 @@ swetha = {
 
 <br>
 
+### 📊 GitHub Activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=swetha-s29&show_icons=true&hide_border=true&bg_color=0d1117&title_color=B83280&icon_color=8B2252&text_color=c9d1d9" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swetha-s29&layout=compact&hide_border=true&bg_color=0d1117&title_color=B83280&text_color=c9d1d9" height="165" alt="Top languages"/>
+
+<img src="https://raw.githubusercontent.com/swetha-s29/swetha-s29/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
+
+<br>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-swethasenthilkumar29-B83280?style=for-the-badge)](https://linkedin.com/in/swethasenthilkumar29)
 [![Email](https://img.shields.io/badge/Email-swethas29sw%40gmail.com-6A0DAD?style=for-the-badge)](mailto:swethas29sw@gmail.com)
-
-<sub>Open to AI/ML, Computer Vision, and Generative AI internship & entry-level roles.</sub>
 
 </div>
