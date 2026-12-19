@@ -13,11 +13,11 @@
 
 <br>
 
-I'm a B.Tech student in Artificial Intelligence & Data Science at SNS College of Engineering, Coimbatore, graduating in 2027. I'm mainly interested in machine learning and computer vision, and I'm exploring generative AI, especially fine-tuning LLMs efficiently.
+Final-year AI & Data Science student at SNS College of Engineering, Coimbatore. Most of my ML work so far has been on the part around the model: annotating images, cleaning datasets, and checking whether the data is actually fit for training. Computer vision is where I've done the most, and I'm now learning how to adapt large language models without retraining them from scratch.
 
-- 🔬 Currently working on **DataForge**, a dataset preparation tool for ML
-- 🛰️ Interned on real-time object detection with YOLOv8 and TensorFlow
-- 🧠 Interested in computer vision, model training, and LLM fine-tuning
+- 🔬 Building **DataForge** to catch dataset problems before training starts
+- 🛰️ Interned on real-time object detection with YOLOv8, including annotating the training data in Roboflow
+- 🧠 Experimenting with LoRA adapters to fine-tune LLMs while keeping the base model frozen
 - 📫 Reach me: [LinkedIn](https://linkedin.com/in/swethasenthilkumar29) · swethas29sw@gmail.com
 
 <br>
