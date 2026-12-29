@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=B83280&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Machine+Learning+%7C+Computer+Vision;Exploring+Generative+AI" alt="Typing SVG" />
 
-# 👋🏼 Hi, I'm Swetha!
+# 👋🏼 Hi, I'm Swethaaa!
 ### Learning how machines learn
 
 </div>
